@@ -12,11 +12,12 @@
 | 主页 | `index.html` | 大尺寸官方叠版标志、两句格言自动轮播、品牌「回望 · 猎隼」来处、ArkSanity 作品引子 |
 | 团队 | `team.html` | ZeroMountain 与午马的人物档案、共同职位与格言、团队工作方式 |
 | 作品 | `works.html` | ArkSanity 产品档案：产品名片、7 个功能章节、技术栈、16 页宣传页画廊与完整声明 |
-| 个人页 | `z/index.html` | ZeroMountain 的个人页：生平简介、13 张摄影作品、19 张自设设定图与影像 |
+| 个人页 | `z/index.html` | ZeroMountain 的个人页：整幅头图、生平、喜好与 B站链接、19 张自设影像 |
+| 摄影页 | `z/photography.html` | 13 张摄影作品与卷首拼贴，独立成页、带灯箱 |
 
 主站三页共用 `assets/styles.css` 与 `assets/site.js`，导航可互相直达。团队页 ZeroMountain 的名字下方有通往个人页的入口。
 
-个人页位于 `z/`，自带一份同源的设计系统（`base.css`、`site.js`、字体与标志），另有自己的 `z.css` / `z.js` / `z-data.js`，可独立部署为 `z.earthrise.cn`。
+个人页位于 `z/`，自带一份同源的设计系统（`base.css`、`site.js`、字体与标志），另有自己的 `z.css` / `z.js` / `z-data.js`，可独立部署为 `z.earthrise.cn`。页面极简：不放额外的说明文案，保留的可见文字只有 ZeroMountain 确认过的内容与导航文字。
 
 ## 本地预览
 
@@ -47,6 +48,7 @@ earthrise-site/
    └─ slides/                # 16 页旧宣传页的大图与缩略图（WebP）
 └─ z/                         # ZeroMountain 个人页（独立仓库部署为 z.earthrise.cn）
    ├─ index.html
+   ├─ photography.html       # 摄影页
    └─ assets/                 # base.css、z.css、z.js、z-data.js、字体、标志与 WebP 图像
 ```
 
@@ -61,10 +63,10 @@ earthrise-site/
 
 ## 个人页（z.earthrise.cn）
 
-- **图的组织**：`z/assets/images/photos/` 是 13 张摄影作品（按时间排列：白弧、天桥之下、水镜、积云、街口、雪夜、拱窗、铁轨、雪山与旗、向光、举起黄昏、话筒前、桌面舞台）；`z/assets/images/persona/` 是 19 张自设影像（前两张是正方形设定图）；另有 `desk.webp`（书桌）、`hero-scene.webp`（头图 1）、`field-cover.webp`（头图 2）。
-- **数据**：摄影的标题、分类、日期、alt、缩略图/大图路径都在 `z/assets/z-data.js`；页面文案在 `z/index.html`。
-- **目前是初稿**：生平文案、照片标题与分类、自设描述是依据已确认信息和素材写的第一版，等 ZeroMountain 提供完整资料后照单替换即可。
-- **图片加工**：7 张手机摄影原图底部带 XMAGE 相机水印条，已裁掉；日期取自 EXIF（两张无日期的自设周边摄影留空）；大图缩到最长边 2000px，缩略图 900px（自设 720px），统一转 WebP。
+- **页面内容**：`z/index.html` 以带井芹仁菜的 `hero-scene.webp` 作整屏头图；生平为「莲瓣入水而不苦根茎，勿执着。」；之后是「喜欢玩明日方舟，喷射战士3（Splatoon3）。」、B站链接和自设影像。摄影移到独立页 `z/photography.html`，头像拼贴 `field-cover.webp` 作卷首，下面是 13 张摄影作品。
+- **图的组织**：`z/assets/images/photos/` 13 张摄影；`z/assets/images/persona/` 19 张自设影像（前两张是正方形设定图）；`hero-scene.webp` 是头图。书桌那张已按 ZeroMountain 要求移除，不参与页面与素材清单。
+- **数据**：`z/assets/z-data.js` 只保留 alt、缩略图/大图路径和尺寸；旧版的摄影标题、分类、日期与页面说明文案均已删掉。
+- **图片加工**：7 张手机摄影原图底部带 XMAGE 相机水印条，已裁掉；大图缩到最长边 2000px（自设 1600px，头图 2400px），缩略图 900px（自设 720px），统一转 WebP。
 - **同步部署**：主仓的 `z/` 是源码；GitHub 的 `ZeroMountain-Personal` 仓库根目录与之对应，Pages 来源 `main` / root，`CNAME` 为 `z.earthrise.cn`。改完 `z/` 后需要把内容同步到那个仓库。
 
 ## 内容与素材来源
@@ -74,7 +76,7 @@ earthrise-site/
 - **ArkSanity 信息**：取自 `C:\Users\maxou\DevEcoStudioProjects\ArknightSanity\README.md`，版本、平台、功能与隐私声明均以该 README 为准。
 - **ArkSanity 截图与宣传页**：由 `C:\Users\maxou\Desktop\ArkSanity\演示文稿1_预览图` 中的旧宣传页加工而来；界面内的游戏数据与角色素材版权归其原权利人所有。
 - **头像**：ZeroMountain 与午马提供的两张头像。
-- **个人页**：ZeroMountain 提供的「头图」「模型（自设）」「摄影（部分）」三组图片；自设是其本人设计的角色，不是现成角色。摄影标题、分类与生平段落目前为编辑初稿。
+- **个人页**：ZeroMountain 提供的「头图」「模型（自设）」「摄影（部分）」三组图片；自设是其本人设计的角色，不是现成角色。页面文案（生平、喜好、B站链接）由 ZeroMountain 提供。
 - **字体**（均以 SIL Open Font License 1.1 授权，许可全文在 `assets/fonts/licenses/`）：
   - Manrope（拉丁正文与数字）
   - Instrument Serif（英文格言与斜体点缀）
@@ -82,16 +84,16 @@ earthrise-site/
   - Noto Sans SC（中文无衬线，子集自 Windows 自带可变字体）
   - Noto Serif SC（中文衬线，子集自 Windows 自带可变字体）
 
-> 主站的中文两款字体是只包含主站已出现字符的 WOFF2 子集（约 217 KB / 278 KB）；个人页另生成了一套包含其新文案的子集（约 164 KB / 219 KB），以便快速加载。若后续新增较多中文内容，可用 `fontTools` 的 `pyftsubset` 按新的页面文案重新生成子集；缺失字形会自动回退到系统字体，不会显示为方框。
+> 主站的中文两款字体是只包含主站已出现字符的 WOFF2 子集（约 217 KB / 278 KB）；个人页另生成了一套包含其新文案的子集（约 129 KB / 175 KB），以便快速加载。若后续新增较多中文内容，可用 `fontTools` 的 `pyftsubset` 按新的页面文案重新生成子集；缺失字形会自动回退到系统字体，不会显示为方框。
 
 ## 交互与可访问性
 
 - 主页格言约每 5.8 秒自动轮播，支持点击切换、方向键切换、暂停/继续；开启「减少动态效果」时自动关闭轮播，仍可手动切换。
 - 作品页 7 个功能章节支持鼠标点击与方向键切换，并保留 `role="tablist"` / `role="tabpanel"` 语义。
 - 宣传页画廊支持横向滚动、前后按钮和键盘操作；点击任意一页打开灯箱，可用 `←` / `→` 翻页、`Esc` 关闭，关闭后焦点回到原卡片。
-- 个人页摄影集可按类别筛选（天光 / 城市 / 路上 / 收藏）；摄影与自设两个图库共用一个灯箱，同样支持方向键翻页、`Esc` 关闭与焦点归还。
+- 个人页的自设图库与摄影页的 13 张作品共用一个灯箱，支持方向键翻页、`Esc` 关闭与焦点归还。
 - 移动端导航打开后焦点移入菜单、`Esc` 关闭并回到按钮；背景滚动锁定。
-- 全站已通过 axe-core 自动审计（桌面与移动视口，含 7 个功能章节与灯箱状态），无违规项。
+- 全站已通过 axe-core 自动审计（桌面与移动视口，含主站 7 个功能章节、个人页与摄影页的灯箱状态），无违规项。
 - 尊重 `prefers-reduced-motion`；提供跳到主要内容链接、可见焦点样式与图片替代文本。
 
 ## 部署
