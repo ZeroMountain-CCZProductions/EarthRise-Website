@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070b0b">
+  <title>作品 — ArkSanity 方舟理智 · 昇寰 EarthRise</title>
+  <meta name="description" content="ArkSanity（方舟理智）是昇寰 EarthRise 出品的 HarmonyOS 原生《明日方舟》辅助工具：理智、基建、公招、抽卡、干员、集成战略与卫戍协议，收进一个轻量、无广告的赛博终端。">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="昇寰 EarthRise">
+  <meta property="og:title" content="ArkSanity 方舟理智 — 鸿蒙博士的方舟终端">
+  <meta property="og:description" content="昇寰 EarthRise 作品 001：完全使用 HarmonyOS ArkTS 原生开发的《明日方舟》数据监控终端。开源 MIT，邀请测试中。">
+  <meta property="og:image" content="assets/images/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/logos/favicon.svg">
+  <link rel="preload" href="assets/fonts/noto-sans-sc-subset.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/noto-serif-sc-subset.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body id="top" class="page-works theme-works">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="site-grain" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner wrap">
+      <a class="brand" href="index.html" aria-label="昇寰 EarthRise 首页">
+        <img class="brand-lockup" src="assets/logos/earthrise-horizontal-white.svg" alt="昇寰 EarthRise">
+        <img class="brand-emblem" src="assets/logos/raptor-white.svg" alt="" aria-hidden="true">
+      </a>
+      <nav class="desktop-nav" aria-label="主导航">
+        <a href="index.html" class="nav-link"><span class="nav-index">01</span>主页</a>
+        <a href="team.html" class="nav-link"><span class="nav-index">02</span>团队</a>
+        <a href="works.html" class="nav-link is-active" aria-current="page"><span class="nav-index">03</span>作品</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-cta" href="https://gitee.com/ZeroMountain/ark-sanity" target="_blank" rel="noopener noreferrer">
+          <span>Gitee 源码</span><span aria-hidden="true">↗</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="打开导航菜单">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+  </header>
+
+  <aside class="mobile-menu" id="mobileMenu" aria-hidden="true" aria-label="移动端菜单">
+    <div class="mobile-menu-inner wrap">
+      <p class="mobile-menu-kicker">EARTHRISE / 昇寰 · MENU</p>
+      <nav class="mobile-nav" aria-label="移动端导航">
+        <a href="index.html"><span>01</span><strong>主页</strong><em>Home</em></a>
+        <a href="team.html"><span>02</span><strong>团队</strong><em>Team</em></a>
+        <a href="works.html" aria-current="page"><span>03</span><strong>作品</strong><em>Works</em></a>
+      </nav>
+      <div class="mobile-menu-foot">
+        <p>两句信条，两种目光，同一个昇寰。</p>
+        <a href="https://gitee.com/ZeroMountain/ark-sanity" target="_blank" rel="noopener noreferrer">ArkSanity on Gitee <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </aside>
+
+  <main id="main">
+    <!-- Work hero -->
+    <section class="work-hero" aria-labelledby="workTitle">
+      <div class="work-hero-grid wrap">
+        <div class="work-hero-copy">
+          <p class="eyebrow reveal"><span class="eyebrow-mark" aria-hidden="true"></span>WORKS / 作品档案 001</p>
+          <div class="work-brandline reveal" style="--delay:60ms">
+            <img src="assets/images/arksanity-icon.webp" width="800" height="800" alt="ArkSanity 图标：黑蓝线条的涂鸦风兜帽角色，比着剪刀手">
+            <div>
+              <p>EARTHRISE PRESENTS / 2026</p>
+              <h1 id="workTitle">ArkSanity</h1>
+            </div>
+          </div>
+          <p class="work-title-cn reveal" style="--delay:100ms">方舟理智</p>
+          <p class="work-tagline reveal" style="--delay:140ms">鸿蒙博士的<span>方舟终端。</span></p>
+          <p class="work-lead reveal" style="--delay:180ms">把理智、基建、公招、抽卡、干员、肉鸽与卫戍，一起收进一块属于博士的驾驶舱。轻量、无广告、完全原生。</p>
+          <div class="work-tags reveal" style="--delay:220ms">
+            <span>HarmonyOS 26</span><span>ArkTS</span><span>MIT License</span><span>邀请测试中</span>
+          </div>
+          <div class="work-actions reveal" style="--delay:260ms">
+            <a class="btn btn-cyan" href="https://gitee.com/ZeroMountain/ark-sanity" target="_blank" rel="noopener noreferrer"><span>查看 Gitee 源码</span><span class="btn-icon" aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" href="#features"><span>进入功能档案</span><span class="btn-icon" aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        <div class="work-hero-visual reveal" style="--delay:150ms" aria-label="ArkSanity 三张实机界面：首页、抽卡分析与集成战略">
+          <div class="work-glow" aria-hidden="true"></div>
+          <div class="work-grid-floor" aria-hidden="true"></div>
+          <div class="hero-orbit" aria-hidden="true"></div>
+          <div class="hero-phone hp-left">
+            <img src="assets/screens/gacha.webp" width="362" height="730" alt="" loading="lazy">
+            <span class="hero-phone-tag">02 / 抽卡分析</span>
+          </div>
+          <div class="hero-phone hp-right">
+            <img src="assets/screens/rogue.webp" width="362" height="730" alt="" loading="lazy">
+            <span class="hero-phone-tag">03 / 集成战略</span>
+          </div>
+          <div class="hero-phone hp-front">
+            <img src="assets/screens/home.webp" width="362" height="730" alt="" loading="lazy">
+            <span class="hero-phone-tag">01 / 首页</span>
+          </div>
+          <span class="work-badge badge-native" aria-hidden="true">HARMONYOS NATIVE</span>
+          <span class="work-badge badge-version" aria-hidden="true">v1.11 / ONLINE</span>
+        </div>
+      </div>
+      <div class="work-hero-foot wrap">
+        <a class="scroll-cue" href="#overview"><span class="scroll-line" aria-hidden="true"></span>向下，拆开这块终端</a>
+        <p class="hero-edition">ARKNIGHTS THIRD-PARTY TOOL / UNOFFICIAL</p>
+      </div>
+    </section>
+
+    <!-- Facts strip -->
+    <section class="work-facts" aria-label="ArkSanity 速览">
+      <div class="work-facts-grid wrap">
+        <div class="fact reveal"><strong>v1.11</strong><span>当前版本</span></div>
+        <div class="fact reveal" style="--delay:50ms"><strong>API 26</strong><span>HarmonyOS 26</span></div>
+        <div class="fact reveal" style="--delay:100ms"><strong>ArkTS</strong><span>完全原生开发</span></div>
+        <div class="fact reveal" style="--delay:150ms"><strong>11</strong><span>桌面小组件</span></div>
+        <div class="fact reveal" style="--delay:200ms"><strong>6</strong><span>集成战略主题</span></div>
+        <div class="fact reveal" style="--delay:250ms"><strong>MIT</strong><span>开源协议</span></div>
+      </div>
+    </section>
+
+    <!-- Overview -->
+    <section class="work-overview section-pad" id="overview" aria-labelledby="overviewTitle">
+      <div class="wrap">
+        <div class="overview-grid">
+          <div class="overview-lead reveal">
+            <p class="section-kicker cyan"><span>01</span>为什么是 ArkSanity / THE IDEA</p>
+            <h2 id="overviewTitle">把散落在<span class="mobile-break"><br></span>游戏里的日常，<br>收进一块<span>终端</span>。</h2>
+            <p class="lead">《明日方舟》的日常，从来不只是一次签到。理智什么时候回满、公招什么时候刷新、这周的合成玉刷了没有、上一局肉鸽倒在了哪里——它们零散地分布在好几个页面里。</p>
+            <p>ArkSanity 想做的，是给鸿蒙用户一块轻量、美观、无广告的数据监控终端：完全使用 HarmonyOS（ArkTS）原生开发，赛博终端风格，深色 / 浅色双主题，手机、折叠屏、平板与 PC 多端自适应。</p>
+          </div>
+          <div class="product-sheet reveal" role="group" aria-label="ArkSanity 产品名片" style="--delay:120ms">
+            <div class="sheet-head"><span>PRODUCT SHEET</span><span>EARTHRISE / 001</span></div>
+            <dl class="sheet-list">
+              <div><dt>项目名称</dt><dd>ArkSanity / 方舟理智</dd></div>
+              <div><dt>平台</dt><dd>HarmonyOS 26（API 26）</dd></div>
+              <div><dt>开发语言</dt><dd>ArkTS</dd></div>
+              <div><dt>当前版本</dt><dd>1.11</dd></div>
+              <div><dt>开源协议</dt><dd>MIT License</dd></div>
+              <div><dt>当前状态</dt><dd><span class="sheet-status"><i aria-hidden="true"></i>开源 · 邀请测试中</span></dd></div>
+            </dl>
+            <a class="sheet-link" href="https://gitee.com/ZeroMountain/ark-sanity" target="_blank" rel="noopener noreferrer">
+              <span>gitee.com/ZeroMountain/ark-sanity</span><span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="principles-row reveal">
+          <div><span>01</span><strong>原生 ArkTS</strong><small>完全使用 HarmonyOS 原生开发</small></div>
+          <div><span>02</span><strong>无广告</strong><small>只做数据展示，不卖注意力</small></div>
+          <div><span>03</span><strong>本地优先</strong><small>凭证与缓存只保存在本机</small></div>
+          <div><span>04</span><strong>开源 MIT</strong><small>代码公开，欢迎 Issue 与交流</small></div>
+        </div>
+
+        <blockquote class="work-quote reveal">
+          “愿泰拉大陆不再有长草期，祝各位博士十连十黄！”
+          <cite>—— ArkSanity README</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Feature explorer -->
+    <section class="features section-pad" id="features" aria-labelledby="featuresTitle">
+      <div class="wrap">
+        <header class="split-head reveal">
+          <div>
+            <p class="section-kicker cyan"><span>02</span>功能档案 / FEATURE ARCHIVE</p>
+            <h2 id="featuresTitle">把功能，<br>摊开来看。</h2>
+          </div>
+          <p class="split-side">七个章节，按一个博士真正会关心的顺序排好。点一下标签，翻开其中一页。</p>
+        </header>
+
+        <div class="feature-shell reveal">
+          <p class="feature-swipe-hint" aria-hidden="true"><span>←</span>左右滑动切换章节<span>→</span></p>
+          <div class="feature-tabs" role="tablist" aria-label="ArkSanity 功能章节">
+            <button class="feature-tab is-active" id="feature-tab-home" type="button" role="tab" aria-selected="true" aria-controls="feature-home" data-feature="home"><span>01</span>驾驶舱</button>
+            <button class="feature-tab" id="feature-tab-gacha" type="button" role="tab" aria-selected="false" aria-controls="feature-gacha" data-feature="gacha" tabindex="-1"><span>02</span>抽卡分析</button>
+            <button class="feature-tab" id="feature-tab-roster" type="button" role="tab" aria-selected="false" aria-controls="feature-roster" data-feature="roster" tabindex="-1"><span>03</span>干员与生涯</button>
+            <button class="feature-tab" id="feature-tab-rogue" type="button" role="tab" aria-selected="false" aria-controls="feature-rogue" data-feature="rogue" tabindex="-1"><span>04</span>集成战略</button>
+            <button class="feature-tab" id="feature-tab-garrison" type="button" role="tab" aria-selected="false" aria-controls="feature-garrison" data-feature="garrison" tabindex="-1"><span>05</span>卫戍协议</button>
+            <button class="feature-tab" id="feature-tab-widgets" type="button" role="tab" aria-selected="false" aria-controls="feature-widgets" data-feature="widgets" tabindex="-1"><span>06</span>桌面与提醒</button>
+            <button class="feature-tab" id="feature-tab-privacy" type="button" role="tab" aria-selected="false" aria-controls="feature-privacy" data-feature="privacy" tabindex="-1"><span>07</span>数据与隐私</button>
+          </div>
+
+          <div class="feature-panels">
+            <!-- 01 Home -->
+            <div class="feature-panel is-active" id="feature-home" role="tabpanel" aria-labelledby="feature-tab-home" data-feature="home" tabindex="0">
+              <div class="feature-copy">
+                <p class="feature-count">CHAPTER 01 / 07</p>
+                <h3>博士的<span>驾驶舱</span></h3>
+                <p class="feature-lead">助理干员、理智读数、基建与任务——打开 App 第一眼，就是今天的罗德岛。</p>
+                <ul class="feature-points">
+                  <li><strong>助理干员 Hero</strong><span>精一 / 精二 / 时装自由切换；立绘可缩放、拖动，按「干员 + 阶段」记住构图，每天还有一句助理干员台词。</span></li>
+                  <li><strong>理智面板</strong><span>当前理智、上限、恢复倒计时与进度条；每日签到可一键完成，也能在同步成功后静默自动签到。</span></li>
+                  <li><strong>实时数据</strong><span>训练室、公开招募、公招刷新、每周报酬合成玉、每日任务、每周任务、数据增补仪、数据增补条。</span></li>
+                  <li><strong>快捷入口</strong><span>全部干员、卫戍战绩、集成战略，以及下拉刷新与底部导航，常用页面一步直达。</span></li>
+                </ul>
+                <div class="feature-tags"><span>ArkUI</span><span>助理干员</span><span>自动签到</span></div>
+              </div>
+              <div class="feature-visual">
+                <figure class="app-phone"><img src="assets/screens/home.webp" width="362" height="730" alt="ArkSanity 首页实机截图：助理干员 Hero、理智面板与实时数据入口" loading="lazy"></figure>
+                <p class="visual-caption">实机截图 / 深色主题 / 01</p>
+              </div>
+            </div>
+
+            <!-- 02 Gacha -->
+            <div class="feature-panel" id="feature-gacha" role="tabpanel" aria-labelledby="feature-tab-gacha" data-feature="gacha" tabindex="0" hidden>
+              <div class="feature-copy">
+                <p class="feature-count">CHAPTER 02 / 07</p>
+                <h3>每一抽，<span>都算数。</span></h3>
+                <p class="feature-lead">从总览到单池、从六星到歪卡——把每一抽都摊开来看。</p>
+                <ul class="feature-points">
+                  <li><strong>抽卡总览</strong><span>总抽数、六星数量、出率、平均出六星、记录区间，一屏看清欧非。</span></li>
+                  <li><strong>卡池与时间线</strong><span>按卡池分别统计；六星按时间线逐条列出，第几抽、出的谁、哪天出的、UP 还是歪，一目了然。</span></li>
+                  <li><strong>本地累积</strong><span>官方只保留最近 90 天记录，已读记录会持续保存在本机，越用越完整。</span></li>
+                  <li><strong>自动取凭证</strong><span>通过鹰角通行证一次登录，同时取得森空岛 cred / 签名 token 与抽卡凭证，不必再单独登录森空岛网页版。</span></li>
+                </ul>
+                <div class="feature-tags"><span>卡池统计</span><span>六星时间线</span><span>本地缓存</span></div>
+              </div>
+              <div class="feature-visual">
+                <figure class="app-phone"><img src="assets/screens/gacha.webp" width="362" height="730" alt="ArkSanity 抽卡分析实机截图：卡池统计与六星时间线" loading="lazy"></figure>
+                <p class="visual-caption">实机截图 / 深色主题 / 02</p>
+              </div>
+            </div>
+
+            <!-- 03 Roster & career -->
+            <div class="feature-panel" id="feature-roster" role="tabpanel" aria-labelledby="feature-tab-roster" data-feature="roster" tabindex="0" hidden>
+              <div class="feature-copy">
+                <p class="feature-count">CHAPTER 03 / 07</p>
+                <h3>你的泰拉，<span>你的履历。</span></h3>
+                <p class="feature-lead">收集、练度、技能、模组与几年的博士生涯，都好好地留在这里。</p>
+                <ul class="feature-points">
+                  <li><strong>干员图鉴</strong><span>搜索、稀有度 / 职业 / 阶段筛选与排序；收集统计与网格 / 列表视图（宽屏 6 列）全部就位。</span></li>
+                  <li><strong>干员详情</strong><span>多形态立绘与时装、基础档案、技能、模组一并呈现；立绘可缩放、拖动，并按「干员 + 阶段」记住构图。</span></li>
+                  <li><strong>干员模型</strong><span>内嵌 Spine Runtimes 3.8 查看器：正面 / 背面 / 基建 × 时装 × 动作，可暂停、可播放；WebGL 不可用时自动回退 Canvas 2D。</span></li>
+                  <li><strong>博士生涯</strong><span>任期、干员总数、六星、精二、皮肤、家具、蚀刻章、作战进度、助战干员与最近战绩，压成一张履历表。</span></li>
+                </ul>
+                <div class="feature-tags"><span>Spine 3.8</span><span>立绘构图</span><span>博士生涯</span></div>
+              </div>
+              <div class="feature-visual feature-visual-double">
+                <div class="phone-pair">
+                  <figure class="app-phone phone-small phone-tilt-l"><img src="assets/screens/operators.webp" width="362" height="730" alt="ArkSanity 干员图鉴实机截图：收集统计、搜索筛选与干员列表" loading="lazy"></figure>
+                  <figure class="app-phone phone-small phone-tilt-r"><img src="assets/screens/operator-detail.webp" width="362" height="730" alt="ArkSanity 干员详情实机截图：立绘、玩家练度与技能" loading="lazy"></figure>
+                </div>
+                <p class="visual-caption">实机截图 / 干员图鉴 × 干员详情</p>
+              </div>
+            </div>
+
+            <!-- 04 Rogue -->
+            <div class="feature-panel" id="feature-rogue" role="tabpanel" aria-labelledby="feature-tab-rogue" data-feature="rogue" tabindex="0" hidden>
+              <div class="feature-copy">
+                <p class="feature-count">CHAPTER 04 / 07</p>
+                <h3>六期肉鸽，<span>全记着。</span></h3>
+                <p class="feature-lead">从黑流树海到界园志异——每一期主题的难度、分数与等级，都替你记着。</p>
+                <ul class="feature-points">
+                  <li><strong>六大主题</strong><span>沉沦者的黑流树海、岁的界园志异、萨卡兹的无终奇语、探索者的银凇止境、水月与深蓝之树、傀影与猩红孤钻。</span></li>
+                  <li><strong>每期概览</strong><span>最高通过难度、最高结算分数、当前肉鸽等级，每期一张主题卡。</span></li>
+                  <li><strong>战绩详情</strong><span>结局、分队、用时、初始干员、招募干员、收藏品与得分；赢没赢、带了谁，翻出来都是故事。</span></li>
+                  <li><strong>历程回顾</strong><span>在一局一局的记录里回看收藏与经历，不用再进游戏逐层翻找。</span></li>
+                </ul>
+                <div class="feature-tags"><span>6 大主题</span><span>战绩详情</span><span>历程回顾</span></div>
+              </div>
+              <div class="feature-visual feature-visual-double">
+                <div class="phone-pair">
+                  <figure class="app-phone phone-small phone-tilt-l"><img src="assets/screens/rogue.webp" width="362" height="730" alt="ArkSanity 集成战略实机截图：六大主题卡片" loading="lazy"></figure>
+                  <figure class="app-phone phone-small phone-tilt-r"><img src="assets/screens/rogue-detail.webp" width="362" height="764" alt="ArkSanity 集成战略战绩详情实机截图：结局、初始干员与招募干员" loading="lazy"></figure>
+                </div>
+                <p class="visual-caption">实机截图 / 集成战略 × 战绩详情</p>
+              </div>
+            </div>
+
+            <!-- 05 Garrison -->
+            <div class="feature-panel" id="feature-garrison" role="tabpanel" aria-labelledby="feature-tab-garrison" data-feature="garrison" tabindex="0" hidden>
+              <div class="feature-copy">
+                <p class="feature-count">CHAPTER 05 / 07</p>
+                <h3>每一局卫戍，<span>都留档。</span></h3>
+                <p class="feature-lead">联合回合、上场干员、击杀和资金——每一局都能翻出来看。</p>
+                <ul class="feature-points">
+                  <li><strong>赛季统计</strong><span>本季称号、六维次数、对局列表与最近战绩。</span></li>
+                  <li><strong>对局卡片</strong><span>联合回合、上场干员、击杀与资金、日期与用时，关键数据摆在一起。</span></li>
+                  <li><strong>阵容回顾</strong><span>8 位上场干员：头像、等级、局内评级、装备图标与盟约，一局阵容完整回放。</span></li>
+                  <li><strong>对局详情</strong><span>称号记录、最佳记录、获赞与入职日等生涯数据，也一并留档。</span></li>
+                </ul>
+                <div class="feature-tags"><span>赛季统计</span><span>阵容回顾</span><span>对局留档</span></div>
+              </div>
+              <div class="feature-visual">
+                <figure class="app-phone app-phone-short"><img src="assets/screens/garrison.webp" width="362" height="602" alt="ArkSanity 卫戍协议实机截图：两局对局卡片、上场干员阵容与评级" loading="lazy"></figure>
+                <p class="visual-caption">实机截图 / 卫戍协议 · 战绩</p>
+              </div>
+            </div>
+
+            <!-- 06 Widgets -->
+            <div class="feature-panel" id="feature-widgets" role="tabpanel" aria-labelledby="feature-tab-widgets" data-feature="widgets" tabindex="0" hidden>
+              <div class="feature-copy">
+                <p class="feature-count">CHAPTER 06 / 07</p>
+                <h3>桌面上，<span>也在身边。</span></h3>
+                <p class="feature-lead">11 款桌面小组件，加三类到点提醒。不打开 App，也知道今天的罗德岛怎么样了。</p>
+                <ul class="feature-points">
+                  <li><strong>11 款桌面小组件</strong><span>理智 2×2 / 1×2 / 4×4 九宫格、生涯 2×4 / 2×2、卫戍 2×4、肉鸽 2×4 / 2×2、任务 2×2、公招刷新 1×2、合成玉 1×2。</span></li>
+                  <li><strong>三类代理提醒</strong><span>理智回满、训练室完成、公开招募完成，由系统代理提醒发送；即使 App 在后台被清理，也能按时通知。</span></li>
+                  <li><strong>恰到好处的分寸</strong><span>提示音跟随系统通知音，提醒分类可单独开关，也能一键清空全部定时提醒；另支持测试通知与每日签到结果通知。</span></li>
+                  <li><strong>自动刷新</strong><span>小组件约 30 分钟自动刷新，打开 App 即同步；卡片数据在线 / 离线均有本地快照兜底。</span></li>
+                </ul>
+                <div class="feature-tags"><span>FormKit</span><span>ReminderAgent</span><span>WorkScheduler</span></div>
+              </div>
+              <div class="feature-visual feature-visual-custom">
+                <div class="widget-board" role="img" aria-label="ArkSanity 桌面小组件界面示意：理智 61/210 与恢复倒计时、公开招募刷新进度、每周合成玉 1800/1800、每日任务，以及理智回满、训练室完成、公开招募完成三类提醒。">
+                  <div class="wb-top"><span><i aria-hidden="true"></i>WIDGET BOARD</span><span>UI MOCK / 11 WIDGETS</span></div>
+                  <div class="widget-grid">
+                    <div class="wg-card wg-sanity">
+                      <span class="wg-label">当前理智 / SANITY</span>
+                      <div class="wg-value">61<small>/ 210</small></div>
+                      <div class="wg-progress"><i style="width:29%"></i></div>
+                      <div class="wg-foot"><span>恢复倒计时</span><strong>14:51:05</strong></div>
+                    </div>
+                    <div class="wg-card wg-recruit">
+                      <span class="wg-label">公开招募</span>
+                      <div class="wg-ring"><span>0<small>%</small></span></div>
+                      <div class="wg-foot"><span>刷新倒计时</span><strong>08:24:00</strong></div>
+                    </div>
+                    <div class="wg-card wg-jade">
+                      <span class="wg-label">每周合成玉</span>
+                      <div class="wg-value">1800<small>/ 1800</small></div>
+                      <div class="wg-progress"><i style="width:100%"></i></div>
+                      <div class="wg-foot"><span>刷新</span><strong>周一 04:00</strong></div>
+                    </div>
+                    <div class="wg-card wg-task">
+                      <span class="wg-label">每日任务</span>
+                      <div class="wg-check"><i aria-hidden="true">✓</i><span>三件日常，清清爽爽</span></div>
+                      <div class="wg-task-dots"><span>训练室</span><span>公招</span><span>数据增补</span></div>
+                      <div class="wg-foot"><span>本地快照</span><strong>刚刚同步</strong></div>
+                    </div>
+                  </div>
+                  <div class="wb-reminders">
+                    <span class="wb-remind-label">到点提醒</span>
+                    <span><i aria-hidden="true"></i>理智回满</span>
+                    <span><i aria-hidden="true"></i>训练室完成</span>
+                    <span><i aria-hidden="true"></i>公开招募完成</span>
+                  </div>
+                </div>
+                <p class="visual-caption">界面示意 / 数据仅作排版演示</p>
+              </div>
+            </div>
+
+            <!-- 07 Privacy -->
+            <div class="feature-panel" id="feature-privacy" role="tabpanel" aria-labelledby="feature-tab-privacy" data-feature="privacy" tabindex="0" hidden>
+              <div class="feature-copy">
+                <p class="feature-count">CHAPTER 07 / 07</p>
+                <h3>你的数据，<span>留在你手里。</span></h3>
+                <p class="feature-lead">一个工具，可以既好用，又不越界。</p>
+                <ul class="feature-points">
+                  <li><strong>只取授权数据</strong><span>展示的理智、基建、干员、抽卡等数据，均由用户本人授权登录后，通过森空岛官方公开接口获取；不抓取、不缓存未经授权的数据。</span></li>
+                  <li><strong>凭证仅存本地</strong><span>不保存、不上传账号、密码及登录凭证；Token / Cred 只存在于设备本地沙箱。</span></li>
+                  <li><strong>非官方，非商业</strong><span>个人开发的第三方工具，与鹰角网络、森空岛无隶属、关联、合作、赞助或授权关系，仅作个人游戏数据的辅助展示。</span></li>
+                  <li><strong>外观与后台</strong><span>深色 / 浅色 / 跟随系统与多套主题主色；WorkScheduler 定时静默刷新，登录态过期自动重连。</span></li>
+                </ul>
+                <div class="feature-tags"><span>LOCAL FIRST</span><span>官方公开接口</span><span>多端自适应</span></div>
+              </div>
+              <div class="feature-visual feature-visual-custom">
+                <div class="privacy-board" role="img" aria-label="数据流示意：用户本人授权后，ArkSanity 通过森空岛与鹰角通行证官方公开接口读取数据，令牌与缓存只保存在设备本地沙箱。">
+                  <div class="pb-head"><span>DATA FLOW / 本地优先</span><span class="pb-lock"><i aria-hidden="true"></i>LOCAL ONLY</span></div>
+                  <div class="pb-flow">
+                    <div class="pb-node pb-official">
+                      <span class="pb-step">01 / SOURCE</span>
+                      <strong>森空岛 · 鹰角通行证</strong>
+                      <small>用户授权后的官方公开接口</small>
+                    </div>
+                    <div class="pb-connector" aria-hidden="true"><i></i><span>授权取数</span><i></i></div>
+                    <div class="pb-node pb-app">
+                      <span class="pb-step">02 / ARKSANITY</span>
+                      <strong>只展示，不交易</strong>
+                      <small>无广告 · 不抓取未授权数据 · 不作商业用途</small>
+                    </div>
+                    <div class="pb-connector" aria-hidden="true"><i></i><span>写入本机</span><i></i></div>
+                    <div class="pb-node pb-device">
+                      <span class="pb-step">03 / THIS DEVICE</span>
+                      <strong>你的设备</strong>
+                      <small>Token / Cred · 抽卡缓存 · 小组件快照</small>
+                    </div>
+                  </div>
+                  <div class="pb-foot"><span>PRIVACY BY DEFAULT</span><span>NO CLOUD ACCOUNT</span><span>NO ADS</span></div>
+                </div>
+                <p class="visual-caption">数据流示意 / 本地优先</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech stack -->
+    <section class="stack section-pad" id="stack" aria-labelledby="stackTitle">
+      <div class="wrap">
+        <header class="split-head reveal">
+          <div>
+            <p class="section-kicker cyan"><span>03</span>技术档案 / UNDER THE HOOD</p>
+            <h2 id="stackTitle">原生，<br>不是套壳。</h2>
+          </div>
+          <p class="split-side">从声明式界面到系统级提醒与桌面卡片，ArkSanity 完全以 HarmonyOS ArkTS 原生开发。下面这些名字，构成了它从接口到桌面的整条路径。</p>
+        </header>
+
+        <div class="stack-grid">
+          <article class="stack-card reveal">
+            <div class="stack-card-top"><span>01 / UI</span><span class="stack-glyph" aria-hidden="true">▦</span></div>
+            <h3>ArkUI</h3>
+            <p>声明式界面、深色 / 浅色 / 跟随系统、多套主题主色；手机、折叠屏、平板与 PC 自适应，以及 11 个服务卡片页面。</p>
+            <div class="stack-tags"><span>ArkUI</span><span>FormKit</span><span>响应式</span></div>
+          </article>
+          <article class="stack-card reveal" style="--delay:70ms">
+            <div class="stack-card-top"><span>02 / SYSTEM</span><span class="stack-glyph" aria-hidden="true">⌘</span></div>
+            <h3>HarmonyOS 26</h3>
+            <p>ArkWeb、ArkData preferences / 文件、NotificationKit、BackgroundTasksKit、FormKit、CoreFileKit，把系统能力一个个接进应用。</p>
+            <div class="stack-tags"><span>API 26</span><span>WorkScheduler</span><span>ArkData</span></div>
+          </article>
+          <article class="stack-card reveal" style="--delay:140ms">
+            <div class="stack-card-top"><span>03 / NETWORK</span><span class="stack-glyph" aria-hidden="true">⌁</span></div>
+            <h3>数据与安全</h3>
+            <p>NetworkKit + CryptoArchitectureKit；HMAC-SHA256 + MD5 请求签名。连接森空岛 / 鹰角通行证官方接口，补充 PRTS.wiki 公开数据。</p>
+            <div class="stack-tags"><span>NetworkKit</span><span>HMAC-SHA256</span><span>MD5</span></div>
+          </article>
+          <article class="stack-card reveal" style="--delay:210ms">
+            <div class="stack-card-top"><span>04 / RENDER</span><span class="stack-glyph" aria-hidden="true">◈</span></div>
+            <h3>Spine 3.8</h3>
+            <p>ArkWeb 内嵌本地 rawfile 页面：优先 spine-webgl，受限时自动回退 spine-canvas；并针对基建模型 atlas 与贴图 UV 不一致打了本地补丁。</p>
+            <div class="stack-tags"><span>Spine Runtimes 3.8</span><span>WebGL</span><span>Canvas 2D</span></div>
+          </article>
+        </div>
+
+        <div class="stack-flow reveal" aria-label="ArkSanity 数据流架构示意">
+          <div class="flow-node"><small>01 / SOURCE</small><strong>官方公开接口</strong><span>森空岛 · 鹰角通行证 · PRTS.wiki</span></div>
+          <span class="flow-arrow" aria-hidden="true">→</span>
+          <div class="flow-node"><small>02 / FETCH</small><strong>签名与解析</strong><span>ArkTS · CryptoArchitectureKit · ArkWeb</span></div>
+          <span class="flow-arrow" aria-hidden="true">→</span>
+          <div class="flow-node"><small>03 / STORE</small><strong>本地缓存</strong><span>ArkData preferences / 文件 · 设备沙箱</span></div>
+          <span class="flow-arrow" aria-hidden="true">→</span>
+          <div class="flow-node"><small>04 / SHOW</small><strong>终端与卡片</strong><span>ArkUI · FormKit · NotificationKit</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- More details -->
+    <section class="more section-pad" aria-labelledby="moreTitle">
+      <div class="wrap">
+        <header class="split-head reveal">
+          <div>
+            <p class="section-kicker cyan"><span>04</span>细节补充 / SMALL THINGS</p>
+            <h2 id="moreTitle">还有这些，<br>等你点开。</h2>
+          </div>
+          <p class="split-side">主舞台之外，还有一堆每天都会用到的小心思。它们不一定出现在宣传页的大标题里，但少了哪一个都不完整。</p>
+        </header>
+        <div class="more-grid">
+          <article class="more-card reveal">
+            <div class="more-head"><span class="more-num">01</span><span class="more-mark" aria-hidden="true">↻</span></div>
+            <h3>登录与续期</h3>
+            <p>鹰角通行证一次登录拿齐森空岛 cred / 签名 token 与抽卡凭证；过期后自动换新、重新授权、静默重连，全程有提示遮罩。</p>
+          </article>
+          <article class="more-card reveal" style="--delay:50ms">
+            <div class="more-head"><span class="more-num">02</span><span class="more-mark" aria-hidden="true">◎</span></div>
+            <h3>立绘构图记忆</h3>
+            <p>当前立绘可拖动、缩放、双击放大与重置；按「干员 + 阶段」保存位置，下次打开还是你调好的样子。</p>
+          </article>
+          <article class="more-card reveal" style="--delay:100ms">
+            <div class="more-head"><span class="more-num">03</span><span class="more-mark" aria-hidden="true">✓</span></div>
+            <h3>自动签到</h3>
+            <p>打开 App 同步成功后静默自动签到，本地当日防重；手动签到入口也一直保留，签到的结果还会推一条通知。</p>
+          </article>
+          <article class="more-card reveal" style="--delay:150ms">
+            <div class="more-head"><span class="more-num">04</span><span class="more-mark" aria-hidden="true">◐</span></div>
+            <h3>主题与适配</h3>
+            <p>深色 / 浅色 / 跟随系统，多套主题主色；手机、折叠屏、平板、PC 各自有对应布局，全屏沉浸式状态栏配 BenderTech 科技字体。</p>
+          </article>
+          <article class="more-card reveal" style="--delay:200ms">
+            <div class="more-head"><span class="more-num">05</span><span class="more-mark" aria-hidden="true">⌕</span></div>
+            <h3>公招与工具箱</h3>
+            <p>公招标签组合、保底判定与干员名单；PRTS 干员图鉴、明日方舟一图流、攒抽计算器等快捷入口，都收在「多功能」里。</p>
+          </article>
+          <article class="more-card reveal" style="--delay:250ms">
+            <div class="more-head"><span class="more-num">06</span><span class="more-mark" aria-hidden="true">↯</span></div>
+            <h3>原生后台</h3>
+            <p>WorkScheduler 定时静默刷新、桌面卡片在线 / 离线刷新、登录态过期自动重连；肉鸽、卫戍、抽卡与小组件快照都在本地。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Campaign archive -->
+    <section class="campaign section-pad" id="campaign" aria-labelledby="campaignTitle">
+      <div class="wrap">
+        <header class="campaign-head reveal">
+          <div>
+            <p class="section-kicker cyan"><span>05</span>宣传页档案 / CAMPAIGN ARCHIVE</p>
+            <h2 id="campaignTitle">那套熟悉的<br>赛博终端。</h2>
+          </div>
+          <div class="campaign-side">
+            <p>为 ArkSanity 制作的 16 页宣传手册，从驾驶舱一路翻到桌面与提醒。点击任意一页，放大翻阅。</p>
+            <div class="gallery-nav" aria-label="宣传页横向滚动控制">
+              <button type="button" id="galleryPrev" aria-label="向左滚动宣传页"><span aria-hidden="true">←</span></button>
+              <button type="button" id="galleryNext" aria-label="向右滚动宣传页"><span aria-hidden="true">→</span></button>
+            </div>
+          </div>
+        </header>
+      </div>
+
+      <div class="campaign-rail" id="campaignRail" tabindex="0" aria-label="ArkSanity 宣传页列表，可横向滚动">
+        <button class="campaign-card" type="button" data-slide="0" aria-label="打开宣传页 01：封面">
+          <span class="campaign-thumb"><img src="assets/slides/01-thumb.webp" width="360" height="480" alt="ArkSanity 宣传页封面：鸿蒙博士的方舟终端" loading="lazy"></span>
+          <span class="campaign-meta"><span class="campaign-num">01</span><span>封面</span></span>
+        </button>
+        <button class="campaign-card" type="button" data-slide="1" aria-label="打开宣传页 02：首页 · 驾驶舱">
+          <span class="campaign-thumb"><img src="assets/slides/02-thumb.webp" width="360" height="480" alt="宣传页 02：首页 · 博士的驾驶舱" loading="lazy"></span>
+          <span class="campaign-meta"><span class="campaign-num">02</span><span>首页 · 驾驶舱</span></span>
+        </button>
+        <button class="campaign-card" type="button" data-slide="2" aria-label="打开宣传页 03：首页 · 实时数据">
+          <span class="campaign-thumb"><img src="assets/slides/03-thumb.webp" width="360" height="480" alt="宣传页 03：首页 · 实时数据" loading="lazy"></span>
+          <span class="campaign-meta"><span class="campaign-num">03</span><span>首页 · 实时数据</span></span>
+        </button>
+        <button class="campaign-card" type="button" data-slide="3" aria-label="打开宣传页 04：抽卡分析">
+          <span class="campaign-thumb"><img src="assets/slides/04-thumb.webp" width="360" height="480" alt="宣传页 04：抽卡分析" loading="lazy"></span>
+          <span class="campaign-meta"><span class="campaign-num">04</span><span>抽卡分析</span></span>
+        </button>
+        <button class="campaign-card" type="button" data-slide="4" aria-label="打开宣传页 05：博士生涯">
+          <span class="campaign-thumb"><img src="assets/slides/05-thumb.webp" width="360" height="480" alt="宣传页 05：博士生涯" loading="lazy"></span>
+          <span class="campaign-meta"><span class="campaign-num">05</span><span>博士生涯</span></span>
+        </button>
+        <button class="campaign-card" type="button" data-slide="5" aria-label="打开宣传页 06：集成战略">
+          <span class="campaign-thumb"><img src="assets/slides/06-thumb.webp" width="360" height="480" alt="宣传页 06：集成战略" loading="lazy"></span>
+          <span class="campaign-meta"><span class="campaign-num">06</span><span>集成战略</span></span>
+        </button>
+        <button class="campaign-card" type="button" data-slide="6" aria-label="打开宣传页 07：集成战略 · 战绩详情">
+          <span class="campaign-thumb"><img src="assets/slides/07-thumb.webp" width="360" height="480" alt="宣传页 07：集成战略 · 战绩详情" loading="lazy"></span>
+          <span class="campaign-meta"><span class="campaign-num">07</span><span>集成战略 · 战绩详情</span></span>
+        </button>
+        <button class="campaign-card" type="button" data-slide="7" aria-label="打开宣传页 08：集成战略 · 历程回顾">
+          <span class="campaign-thumb"><img src="assets/slides/08-thumb.webp" width="360" height="480" alt="宣传页 08：集成战略 · 历程回顾" loading="lazy"></span>
+          <span class="campaign-meta"><span class="campaign-num">08</span><span>集成战略 · 历程回顾</span></span>
+        </button>
+        <button class="campaign-card" type="button" data-slide="8" aria-label="打开宣传页 09：资讯与工具箱">
+          <span class="campaign-thumb"><img src="assets/slides/09-thumb.webp" width="360" height="480" alt="宣传页 09：资讯与工具箱" loading="lazy"></span>
+          <span class="campaign-meta"><span class="campaign-num">09</span><span>资讯与工具箱</span></span>
+        </button>
+        <button class="campaign-card" type="button" data-slide="9" aria-label="打开宣传页 10：干员图鉴">
+          <span class="campaign-thumb"><img src="assets/slides/10-thumb.webp" width="360" height="480" alt="宣传页 10：干员图鉴" loading="lazy"></span>
+          <span class="campaign-meta"><span class="campaign-num">10</span><span>干员图鉴</span></span>
+        </button>
+        <button class="campaign-card" type="button" data-slide="10" aria-label="打开宣传页 11：干员详情">
+          <span class="campaign-thumb"><img src="assets/slides/11-thumb.webp" width="360" height="480" alt="宣传页 11：干员详情" loading="lazy"></span>
+          <span class="campaign-meta"><span class="campaign-num">11</span><span>干员详情</span></span>
+        </button>
+        <button class="campaign-card" type="button" data-slide="11" aria-label="打开宣传页 12：卫戍协议 · 战绩">
+          <span class="campaign-thumb"><img src="assets/slides/12-thumb.webp" width="360" height="480" alt="宣传页 12：卫戍协议 · 战绩" loading="lazy"></span>
+          <span class="campaign-meta"><span class="campaign-num">12</span><span>卫戍协议 · 战绩</span></span>
+        </button>
+        <button class="campaign-card" type="button" data-slide="12" aria-label="打开宣传页 13：卫戍协议 · 规程">
+          <span class="campaign-thumb"><img src="assets/slides/13-thumb.webp" width="360" height="480" alt="宣传页 13：卫戍协议 · 规程" loading="lazy"></span>
+          <span class="campaign-meta"><span class="campaign-num">13</span><span>卫戍协议 · 规程</span></span>
+        </button>
+        <button class="campaign-card" type="button" data-slide="13" aria-label="打开宣传页 14：卫戍协议 · 策略">
+          <span class="campaign-thumb"><img src="assets/slides/14-thumb.webp" width="360" height="480" alt="宣传页 14：卫戍协议 · 策略" loading="lazy"></span>
+          <span class="campaign-meta"><span class="campaign-num">14</span><span>卫戍协议 · 策略</span></span>
+        </button>
+        <button class="campaign-card" type="button" data-slide="14" aria-label="打开宣传页 15：桌面与提醒">
+          <span class="campaign-thumb"><img src="assets/slides/15-thumb.webp" width="360" height="480" alt="宣传页 15：桌面与提醒" loading="lazy"></span>
+          <span class="campaign-meta"><span class="campaign-num">15</span><span>桌面与提醒</span></span>
+        </button>
+        <button class="campaign-card" type="button" data-slide="15" aria-label="打开宣传页 16：更多功能">
+          <span class="campaign-thumb"><img src="assets/slides/16-thumb.webp" width="360" height="480" alt="宣传页 16：更多功能" loading="lazy"></span>
+          <span class="campaign-meta"><span class="campaign-num">16</span><span>更多功能</span></span>
+        </button>
+      </div>
+      <div class="wrap">
+        <p class="campaign-hint"><span aria-hidden="true">←</span> 横向滑动或滚动浏览 · 点击任意一页进入大图 <span aria-hidden="true">→</span></p>
+      </div>
+    </section>
+
+    <!-- Disclaimer -->
+    <section class="disclaimer" aria-labelledby="disclaimerTitle">
+      <div class="wrap disclaimer-grid">
+        <div class="disclaimer-title reveal">
+          <p class="section-kicker amber"><span>!</span>声明 / DISCLAIMER</p>
+          <h2 id="disclaimerTitle">先说清楚，<br>再一起玩。</h2>
+        </div>
+        <div class="disclaimer-body reveal" style="--delay:100ms">
+          <p><strong>非官方第三方工具。</strong>ArkSanity 为个人开发的非官方第三方工具，与上海鹰角网络科技有限公司、森空岛 App 及其运营方之间不存在任何隶属、关联、合作、赞助或授权关系。“明日方舟”“Arknights”“森空岛”及相关名称、标识与商标权均归其各自权利人所有。</p>
+          <p><strong>数据与隐私。</strong>数据均由用户本人授权登录后通过官方公开接口获取；ArkSanity 不会保存或上传账号、密码及登录凭证，Token / Cred 仅存储于设备本地沙箱。</p>
+          <p><strong>素材与用途。</strong>应用内《明日方舟》相关图像素材版权归上海鹰角网络科技有限公司及 / 或相应权利人所有，仅用于玩家个人游戏数据的辅助展示，不作任何商业用途。游戏公告、活动与资讯请以官方发布为准。</p>
+          <p class="disclaimer-links">完整说明与反馈入口：<a href="https://gitee.com/ZeroMountain/ark-sanity" target="_blank" rel="noopener noreferrer">Gitee 开源仓库 <span aria-hidden="true">↗</span></a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/logos/earthrise-horizontal-white.svg" width="879" height="430" alt="昇寰 EarthRise" loading="lazy">
+          <p class="footer-tagline">回望之后，继续向前。</p>
+          <p class="footer-note">一个由 ZeroMountain 与午马组成的独立创作团队。</p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h3>目录 / INDEX</h3>
+            <a href="index.html">主页</a>
+            <a href="team.html">团队</a>
+            <a href="works.html">作品</a>
+          </div>
+          <div class="footer-col">
+            <h3>作品 / WORK</h3>
+            <a href="works.html#overview">ArkSanity 档案</a>
+            <a href="https://gitee.com/ZeroMountain/ark-sanity" target="_blank" rel="noopener noreferrer">Gitee 开源仓库 ↗</a>
+            <a href="works.html#campaign">宣传页画廊</a>
+          </div>
+          <div class="footer-col footer-creeds">
+            <h3>信条 / CREEDS</h3>
+            <p>西郊有密林，助君出重围。</p>
+            <p class="footer-creed-en">Confusion will be my epitaph.</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 昇寰 EarthRise</p>
+        <p class="footer-made">LOOK BACK · RISE AGAIN</p>
+        <a href="#top" class="back-to-top">回到顶部<span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+    <div class="footer-wordmark" aria-hidden="true">RISE AGAIN</div>
+  </footer>
+
+  <!-- Gallery lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-shell" role="document">
+      <div class="lightbox-top">
+        <p><span>ARKSANITY / CAMPAIGN ARCHIVE</span><span id="lightboxCount">01 / 16</span></p>
+        <button class="lightbox-close" type="button" id="lightboxClose" aria-label="关闭大图">关闭 <span aria-hidden="true">✕</span></button>
+      </div>
+      <div class="lightbox-stage">
+        <button class="lightbox-arrow lightbox-prev" type="button" id="lightboxPrev" aria-label="上一页"><span aria-hidden="true">←</span></button>
+        <figure class="lightbox-figure">
+          <img id="lightboxImage" src="" alt="">
+          <figcaption id="lightboxTitle"></figcaption>
+        </figure>
+        <button class="lightbox-arrow lightbox-next" type="button" id="lightboxNext" aria-label="下一页"><span aria-hidden="true">→</span></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/site.js" defer></script>
+</body>
+</html>

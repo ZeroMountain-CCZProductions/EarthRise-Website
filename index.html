@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0a0c09">
+  <title>昇寰 EarthRise — 回望，然后向前造物</title>
+  <meta name="description" content="昇寰（EarthRise）是由 ZeroMountain 与午马组成的独立创作团队。从月面回望的浪漫出发，把认真与好玩写进每一件作品。">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="昇寰 EarthRise">
+  <meta property="og:title" content="昇寰 EarthRise — 回望，然后向前造物">
+  <meta property="og:description" content="一个由 ZeroMountain 与午马组成的独立创作团队。回望，然后向前造物。">
+  <meta property="og:image" content="assets/images/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/logos/favicon.svg">
+  <link rel="preload" href="assets/fonts/noto-sans-sc-subset.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/noto-serif-sc-subset.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body id="top" class="page-home">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="site-grain" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner wrap">
+      <a class="brand" href="index.html" aria-label="昇寰 EarthRise 首页">
+        <img class="brand-lockup" src="assets/logos/earthrise-horizontal-white.svg" alt="昇寰 EarthRise">
+        <img class="brand-emblem" src="assets/logos/raptor-white.svg" alt="" aria-hidden="true">
+      </a>
+      <nav class="desktop-nav" aria-label="主导航">
+        <a href="index.html" class="nav-link is-active" aria-current="page"><span class="nav-index">01</span>主页</a>
+        <a href="team.html" class="nav-link"><span class="nav-index">02</span>团队</a>
+        <a href="works.html" class="nav-link"><span class="nav-index">03</span>作品</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-cta" href="https://gitee.com/ZeroMountain/ark-sanity" target="_blank" rel="noopener noreferrer">
+          <span>ArkSanity</span><span aria-hidden="true">↗</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="打开导航菜单">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+  </header>
+
+  <aside class="mobile-menu" id="mobileMenu" aria-hidden="true" aria-label="移动端菜单">
+    <div class="mobile-menu-inner wrap">
+      <p class="mobile-menu-kicker">EARTHRISE / 昇寰 · MENU</p>
+      <nav class="mobile-nav" aria-label="移动端导航">
+        <a href="index.html" aria-current="page"><span>01</span><strong>主页</strong><em>Home</em></a>
+        <a href="team.html"><span>02</span><strong>团队</strong><em>Team</em></a>
+        <a href="works.html"><span>03</span><strong>作品</strong><em>Works</em></a>
+      </nav>
+      <div class="mobile-menu-foot">
+        <p>两句信条，两种目光，同一个昇寰。</p>
+        <a href="https://gitee.com/ZeroMountain/ark-sanity" target="_blank" rel="noopener noreferrer">ArkSanity on Gitee <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </aside>
+
+  <main id="main">
+    <!-- 01 · Hero -->
+    <section class="home-hero" aria-labelledby="heroTitle">
+      <div class="hero-grid wrap">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="eyebrow-mark" aria-hidden="true"></span>EARTHRISE / 昇寰 · 独立创作团队</p>
+          <h1 class="hero-title reveal" id="heroTitle" style="--delay:70ms">
+            <span>回望，</span>
+            <span>然后<span class="hero-accent">向前造物。</span></span>
+          </h1>
+          <p class="hero-lead reveal" style="--delay:140ms">昇寰（EarthRise）是一个由两位开发者组成的独立团队。我们把从月面回望的浪漫，写进一行行能运行、能使用的代码里。</p>
+          <div class="hero-actions reveal" style="--delay:210ms">
+            <a class="btn btn-primary" href="team.html"><span>认识昇寰</span><span class="btn-icon" aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="works.html"><span>查看作品</span><span class="btn-sub">ArkSanity</span></a>
+          </div>
+          <dl class="hero-stats reveal" style="--delay:280ms">
+            <div><dt>联合创始人</dt><dd>02</dd></div>
+            <div><dt>已公开作品</dt><dd>01</dd></div>
+            <div><dt>还在折腾</dt><dd>∞</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-art reveal" style="--delay:160ms">
+          <div class="hero-sun" aria-hidden="true"></div>
+          <svg class="orbit orbit-a" viewBox="0 0 700 700" aria-hidden="true">
+            <circle cx="350" cy="350" r="316" />
+            <circle cx="350" cy="350" r="242" stroke-dasharray="2 12" />
+            <path d="M20 430C180 610 500 640 680 430" />
+          </svg>
+          <svg class="orbit orbit-b" viewBox="0 0 700 700" aria-hidden="true">
+            <ellipse cx="350" cy="350" rx="330" ry="136" transform="rotate(-24 350 350)" />
+            <path d="M350 18V88M350 612V682M18 350H88M612 350H682" />
+          </svg>
+          <span class="hero-coord coord-a" aria-hidden="true">AS08-14-2383 / EARTHRISE</span>
+          <span class="hero-coord coord-b" aria-hidden="true">回望 · 猎隼 / THE LOOK BACK</span>
+          <div class="hero-lockup" data-parallax="0.04">
+            <img src="assets/logos/earthrise-stacked-white.svg" width="533" height="739" alt="昇寰 EarthRise 官方中英文字标，上方为回望·猎隼眼形徽记">
+          </div>
+          <span class="hero-cross cross-a" aria-hidden="true"></span>
+          <span class="hero-cross cross-b" aria-hidden="true"></span>
+        </div>
+      </div>
+      <div class="hero-foot wrap">
+        <a class="scroll-cue" href="#creeds"><span class="scroll-line" aria-hidden="true"></span>向下，听见两句信条</a>
+        <p class="hero-edition">VOL. 01 / 2026 · 从月球回望</p>
+      </div>
+    </section>
+
+    <!-- 02 · Creeds rotator -->
+    <section class="creeds" id="creeds" aria-labelledby="creedsTitle">
+      <div class="wrap">
+        <header class="creeds-head reveal">
+          <p class="section-kicker dark"><span>01</span>两句信条 / TWO CREEDS</p>
+          <h2 class="visually-hidden" id="creedsTitle">昇寰两位联合创始人的格言</h2>
+          <p class="creeds-note">两个人，两种笔迹。让这两句话在这里，来回停留。</p>
+        </header>
+
+        <div class="creeds-stage" id="creedsStage" data-active="0">
+          <span class="creeds-bigquote" aria-hidden="true">“</span>
+
+          <div class="creed creed-zh is-active" id="creed-panel-0" role="tabpanel" aria-labelledby="creed-tab-0" data-creed="0">
+            <div class="creed-label"><span>信条 01</span><i aria-hidden="true"></i>ZEROMOUNTAIN</div>
+            <blockquote class="quote-zh">西郊有密林，<br><span>助君出重围。</span></blockquote>
+            <footer class="creed-footer">
+              <div class="creed-person">
+                <img src="assets/images/zeromountain.jpg" width="1200" height="1200" alt="" loading="lazy">
+                <div><strong>ZeroMountain</strong><span>Co-Founder &amp; Developer</span></div>
+              </div>
+              <p class="creed-caption">—— 格言 01 / 关于突围</p>
+            </footer>
+          </div>
+
+          <div class="creed creed-en" id="creed-panel-1" role="tabpanel" aria-labelledby="creed-tab-1" data-creed="1" aria-hidden="true">
+            <div class="creed-label"><span>信条 02</span><i aria-hidden="true"></i>午马</div>
+            <blockquote class="quote-en">Confusion will be<br><em>my epitaph.</em></blockquote>
+            <p class="creed-translation">困惑，将是我的墓志铭。<span>—— 午马的格言，出自 King Crimson《Epitaph》</span></p>
+            <footer class="creed-footer">
+              <div class="creed-person">
+                <img src="assets/images/wuma.jpg" width="640" height="640" alt="" loading="lazy">
+                <div><strong>午马</strong><span>Co-Founder &amp; Developer</span></div>
+              </div>
+              <p class="creed-caption">—— 格言 02 / 关于困惑</p>
+            </footer>
+          </div>
+        </div>
+
+        <div class="creeds-controls reveal">
+          <div class="creed-tabs" role="tablist" aria-label="切换格言">
+            <button class="creed-tab is-active" id="creed-tab-0" type="button" role="tab" aria-selected="true" aria-controls="creed-panel-0" data-target="0">
+              <span class="creed-tab-num">01</span>
+              <span class="creed-tab-name">ZeroMountain<small>西郊有密林，助君出重围。</small></span>
+            </button>
+            <button class="creed-tab" id="creed-tab-1" type="button" role="tab" aria-selected="false" aria-controls="creed-panel-1" data-target="1" tabindex="-1">
+              <span class="creed-tab-num">02</span>
+              <span class="creed-tab-name">午马<small>Confusion will be my epitaph.</small></span>
+            </button>
+          </div>
+          <div class="creed-meta">
+            <span class="creed-counter" aria-hidden="true"><b id="creedCurrent">01</b><span>/ 02</span></span>
+            <button class="creed-pause" id="creedPause" type="button" aria-pressed="false">
+              <span class="pause-icon" aria-hidden="true"></span><span class="pause-label">暂停</span>
+            </button>
+          </div>
+        </div>
+        <div class="creed-progress" aria-hidden="true"><span id="creedProgress"></span></div>
+      </div>
+    </section>
+
+    <!-- Ribbon -->
+    <div class="ribbon" aria-hidden="true">
+      <div class="ribbon-track">
+        <div class="ribbon-group">
+          <span>LOOK BACK</span><i></i><span>RISE AGAIN</span><i></i><span>回望 · 猎隼</span><i></i><span>EARTHRISE</span><i></i><span>昇寰</span><i></i><span>从月球回望</span><i></i>
+        </div>
+        <div class="ribbon-group">
+          <span>LOOK BACK</span><i></i><span>RISE AGAIN</span><i></i><span>回望 · 猎隼</span><i></i><span>EARTHRISE</span><i></i><span>昇寰</span><i></i><span>从月球回望</span><i></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- 03 · Concept -->
+    <section class="concept" id="concept" aria-labelledby="conceptTitle">
+      <div class="wrap">
+        <div class="concept-head reveal">
+          <p class="section-kicker"><span>02</span>名字的来处 / THE LOOK BACK</p>
+          <p class="concept-meta">APOLLO 8 · AS08-14-2383 · 1968.12.24</p>
+        </div>
+        <div class="concept-main">
+          <div class="concept-copy reveal">
+            <h2 id="conceptTitle">把地球，藏进<br>一只<span class="serif-em">回望</span>的眼。</h2>
+            <p class="lead">「回望」来自 Apollo 8 的 Earthrise：从月球轨道回头，看见地球悬在月平线上。</p>
+            <p>昇寰的主标把这段回望拆成一副猎隼的眼睛：下睑是月平线，瞳仁是带着晨昏线的地球；右上抽出三枚冠羽，左下探出一枚反钩。温柔的地球，于是有了锋利的目光。</p>
+            <a class="text-link" href="team.html">认识造出它的人<span aria-hidden="true">→</span></a>
+          </div>
+          <div class="concept-visual reveal" style="--delay:120ms">
+            <div class="concept-disc" aria-hidden="true"></div>
+            <div class="concept-ring ring-one" aria-hidden="true"></div>
+            <div class="concept-ring ring-two" aria-hidden="true"></div>
+            <div class="concept-emblem">
+              <img src="assets/logos/raptor-white.svg" width="512" height="512" alt="回望·猎隼主标：地球是瞳仁的眼形，右上带三枚冠羽" loading="lazy">
+            </div>
+            <span class="concept-tag tag-top" aria-hidden="true">PRIMARY MARK / 01</span>
+            <span class="concept-tag tag-bottom" aria-hidden="true">回望 · 猎隼 / RAPTOR</span>
+          </div>
+        </div>
+
+        <div class="concept-cuts">
+          <article class="cut reveal">
+            <span class="cut-num">01</span>
+            <div>
+              <h3>抬眸 <em>TILT</em></h3>
+              <p>眼轴上挑 10°。视线从平静的凝望，变成猛禽锁定猎物般的专注。</p>
+            </div>
+          </article>
+          <article class="cut reveal" style="--delay:80ms">
+            <span class="cut-num">02</span>
+            <div>
+              <h3>生冠 <em>CREST</em></h3>
+              <p>三枚冠羽向右上扫出，一枚反钩在左下回应。斜向对抗，让目光有了速度。</p>
+            </div>
+          </article>
+          <article class="cut reveal" style="--delay:160ms">
+            <span class="cut-num">03</span>
+            <div>
+              <h3>藏月 <em>LUNAR TRACE</em></h3>
+              <p>下睑仍是月平线，瞳仁仍留着左下的一弯暗缘。晨昏线没有被丢掉。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · Selected work -->
+    <section class="home-work" aria-labelledby="homeWorkTitle">
+      <div class="wrap">
+        <header class="home-work-head reveal">
+          <div>
+            <p class="section-kicker cyan"><span>03</span>作品 / SELECTED WORK</p>
+            <h2 id="homeWorkTitle">目前只有一件，<br>但我们把它<span class="mobile-break"><br></span>做得很深。</h2>
+          </div>
+          <div class="home-work-side">
+            <span class="count-display" aria-hidden="true">001</span>
+            <p>从首页的理智读数，到一局肉鸽的完整战绩，我们想做的不是“能看”，而是每天都会打开。</p>
+          </div>
+        </header>
+
+        <article class="teaser-card reveal">
+          <div class="teaser-visual">
+            <div class="teaser-grid-bg" aria-hidden="true"></div>
+            <div class="teaser-glow" aria-hidden="true"></div>
+            <div class="teaser-brand">
+              <img src="assets/images/arksanity-icon.webp" width="800" height="800" alt="" loading="lazy">
+              <div><strong>ArkSanity</strong><span>方舟理智</span></div>
+            </div>
+            <div class="teaser-phones" aria-hidden="true">
+              <div class="teaser-phone tp-back"><img src="assets/screens/gacha.webp" width="362" height="730" alt="" loading="lazy"></div>
+              <div class="teaser-phone tp-mid"><img src="assets/screens/rogue.webp" width="362" height="730" alt="" loading="lazy"></div>
+              <div class="teaser-phone tp-front"><img src="assets/screens/home.webp" width="362" height="730" alt="" loading="lazy"></div>
+            </div>
+            <span class="teaser-stamp" aria-hidden="true">HARMONYOS<br>NATIVE</span>
+          </div>
+          <div class="teaser-copy">
+            <div class="teaser-badges">
+              <span class="status-pill"><i aria-hidden="true"></i>邀请测试中</span>
+              <span class="pill">HarmonyOS · ArkTS</span>
+            </div>
+            <h3>ArkSanity <span>/ 方舟理智</span></h3>
+            <p class="teaser-tagline">鸿蒙博士的方舟终端。</p>
+            <p class="teaser-desc">一款完全使用 HarmonyOS（ArkTS）原生开发的《明日方舟》辅助工具：理智、基建、公招、抽卡、干员、集成战略与卫戍协议，收进一个轻量、无广告的赛博终端。</p>
+            <ul class="teaser-facts">
+              <li><strong>v1.11</strong><span>当前版本</span></li>
+              <li><strong>11</strong><span>桌面小组件</span></li>
+              <li><strong>MIT</strong><span>开源协议</span></li>
+            </ul>
+            <div class="teaser-actions">
+              <a class="btn btn-cyan" href="works.html"><span>打开作品档案</span><span class="btn-icon" aria-hidden="true">→</span></a>
+              <a class="text-link cyan-link" href="https://gitee.com/ZeroMountain/ark-sanity" target="_blank" rel="noopener noreferrer">Gitee 源码<span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 05 · Closing CTA -->
+    <section class="closing-cta home-cta" aria-labelledby="homeCtaTitle">
+      <div class="wrap">
+        <div class="closing-copy reveal">
+          <p class="section-kicker dark"><span>04</span>保持联络 / SAY HELLO</p>
+          <h2 id="homeCtaTitle">世界很大，<br>先做点<span>好玩的。</span></h2>
+        </div>
+        <div class="closing-side reveal" style="--delay:100ms">
+          <p>想聊聊代码、设计，或者只是路过打个招呼——来 Gitee 找我们。代码、Issue 和 ArkSanity 的更新都在那里。</p>
+          <a class="btn btn-dark" href="https://gitee.com/ZeroMountain/ark-sanity" target="_blank" rel="noopener noreferrer"><span>去 Gitee 找我们</span><span class="btn-icon" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/logos/earthrise-horizontal-white.svg" width="879" height="430" alt="昇寰 EarthRise" loading="lazy">
+          <p class="footer-tagline">回望之后，继续向前。</p>
+          <p class="footer-note">一个由 ZeroMountain 与午马组成的独立创作团队。</p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h3>目录 / INDEX</h3>
+            <a href="index.html">主页</a>
+            <a href="team.html">团队</a>
+            <a href="works.html">作品</a>
+          </div>
+          <div class="footer-col">
+            <h3>作品 / WORK</h3>
+            <a href="works.html">ArkSanity 档案</a>
+            <a href="https://gitee.com/ZeroMountain/ark-sanity" target="_blank" rel="noopener noreferrer">Gitee 开源仓库 ↗</a>
+            <a href="works.html#campaign">宣传页画廊</a>
+          </div>
+          <div class="footer-col footer-creeds">
+            <h3>信条 / CREEDS</h3>
+            <p>西郊有密林，助君出重围。</p>
+            <p class="footer-creed-en">Confusion will be my epitaph.</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 昇寰 EarthRise</p>
+        <p class="footer-made">LOOK BACK · RISE AGAIN</p>
+        <a href="#top" class="back-to-top">回到顶部<span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+    <div class="footer-wordmark" aria-hidden="true">RISE AGAIN</div>
+  </footer>
+
+  <script src="assets/site.js" defer></script>
+</body>
+</html>
