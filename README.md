@@ -59,7 +59,7 @@ earthrise-site/
    ├─ robots.txt
    ├─ sitemap.xml
    └─ assets/                 # base.css、z.css、z.js、z-data.js、字体、标志与 WebP 图像
-      ├─ vrm/ZeroMountain.vrm # 3D 自设模型（原 19.3 MB，网页版 8.65 MB）
+      ├─ vrm/ZeroMountain.vrm # 3D 自设模型（原 19.3 MB，网页版 4.34 MB）
       ├─ vrm/src/             # three-vrm 播放器源码与构建配置
       ├─ z-vrm-viewer.js      # 由 vrm/src 打包生成的 viewer（按需加载）
       └─ images/vrm-poster*.webp # 3D 舞台加载占位与无 WebGL 回退图
@@ -80,7 +80,7 @@ earthrise-site/
 - **图的组织**：`z/assets/images/photos/` 13 张摄影；`z/assets/images/persona/` 19 张自设影像（前两张是正方形设定图）；`hero-scene.webp` 是头图。书桌那张已按 ZeroMountain 要求移除，不参与页面与素材清单。
 - **数据**：`z/assets/z-data.js` 只保留 alt、缩略图/大图路径和尺寸；旧版的摄影标题、分类、日期与页面说明文案均已删掉。
 - **图片加工**：7 张手机摄影原图底部带 XMAGE 相机水印条，已裁掉；大图缩到最长边 2000px（自设 1600px，头图 2400px），缩略图 900px（自设 720px），统一转 WebP。
-- **3D 自设**：`ZeroMountain.vrm` 是 VRM 0.x 模型，54 根人形骨骼，表情含 `blink` / `happy` / `relaxed` / `sad` 等。原文件（19,312,388 B）的 28 张纹理已按最大边 1024（缩略图 512）转成 WebP，并移除未使用的大缩略图，得到 8,654,316 B。
+- **3D 自设**：`ZeroMountain.vrm` 是 VRM 0.x 模型，54 根人形骨骼，表情含 `blink` / `happy` / `relaxed` / `sad` 等。原文件（19,312,388 B）的 28 张纹理已按最大边 1024（缩略图 512）转成 WebP，并移除未使用的大缩略图，得到 8,654,316 B；随后删除 43 组没有任何表情引用的 face morph target（57 → 14），最终为 4,340,476 B（GitHub Pages gzip 后约 1.5 MB）。
 - **同步部署**：主仓的 `z/` 是源码；GitHub 的 `ZeroMountain-Personal` 仓库根目录与之对应，Pages 来源 `main` / root，`CNAME` 为 `z.earthrise.cn`。改完 `z/` 后需要把内容同步到那个仓库。
 
 ## 自设 3D 舞台
